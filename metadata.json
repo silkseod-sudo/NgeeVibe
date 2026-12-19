@@ -1,0 +1,6 @@
+{
+  "name": "NGEEVIBE",
+  "description": "Aplikasi Android resmi NGEEVIBE (ngeevibe.web.id) — platform AI Vibecoding dari ANJAGROUP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
